@@ -18,27 +18,39 @@ st.markdown(
         cursor: none !important;  /* hide cursor */
     }
 
-    /* SIDEBAR: EXTRA-BOLD HOT PINK, TEXT BLACK */
-    section[data-testid="stSidebar"] {
-        background: linear-gradient(
-            180deg,
-            #C20063 0%,
-            #FF1493 40%,
-            #FF0066 100%
-        ) !important;
-        color: #000000 !important;
-        box-shadow: 0 8px 32px rgba(194, 0, 99, 0.7);
-    }
-
-section[data-testid="stSidebar"] * {
+   section[data-testid="stSidebar"] {
+    background: linear-gradient(
+        180deg,
+        #C20063 0%,
+        #FF1493 40%,
+        #FF0066 100%
+    ) !important;
     color: #FFFFFF !important;
-    font-weight: 600 !important;
+    box-shadow: 0 8px 32px rgba(194, 0, 99, 0.7);
+}
+
+section[data-testid="stSidebar"] div {
+    color: #FFFFFF !important;
+}
+
+section[data-testid="stSidebar"] p {
+    color: #FFFFFF !important;
 }
 
 section[data-testid="stSidebar"] label {
     color: #FFFFFF !important;
     font-weight: 700 !important;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3) !important;
 }
+
+section[data-testid="stSidebar"] span {
+    color: #FFFFFF !important;
+}
+
+section[data-testid="stSidebar"] button {
+    color: #FFFFFF !important;
+}
+
 
 
 
@@ -478,6 +490,7 @@ elif page == "Tasks":
 
             if checked != t["completed"]:
                 set_task_completed_from_app(t["id"], checked)
+
 
 
 
