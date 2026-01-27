@@ -15,23 +15,35 @@ st.markdown(
         );
         min-height: 100vh;
     }
-    /* DROPDOWN OPTIONS: WHITE TEXT */
-    section[data-testid="stSidebar"] [data-baseweb="select"] {
+    /* DROPDOWN: WHITE TEXT ON PINK */
+section[data-testid="stSidebar"] [data-baseweb="select"] {
     background-color: #FF1493 !important;
-    }
+    color: #FFFFFF !important;
+}
 
-    section[data-testid="stSidebar"] [role="listbox"] {
+section[data-testid="stSidebar"] [role="listbox"] {
     background-color: #FF1493 !important;
-    }
+    color: #FFFFFF !important;
+}
 
-    section[data-testid="stSidebar"] [role="option"] {
+section[data-testid="stSidebar"] [role="option"] {
     color: #FFFFFF !important;
     background-color: #FF1493 !important;
-    }
+}
 
-    section[data-testid="stSidebar"] [data-baseweb="select"] span {
+section[data-testid="stSidebar"] [data-baseweb="select"] span {
     color: #FFFFFF !important;
-     }
+}
+
+section[data-testid="stSidebar"] div[data-baseweb="select"] {
+    color: #FFFFFF !important;
+}
+
+section[data-testid="stSidebar"] svg {
+    color: #FFFFFF !important;
+}
+
+     
 
     /* SIDEBAR: HOT PINK WITH WHITE TEXT */
     section[data-testid="stSidebar"] {
@@ -473,6 +485,7 @@ elif page == "Tasks":
 
             if checked != t["completed"]:
                 set_task_completed_from_app(t["id"], checked)
+
 
 
 
