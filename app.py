@@ -31,7 +31,7 @@ st.markdown(
     }
 
 section[data-testid="stSidebar"] * {
-    color: #FFFFFF !important;      /* section options WHITE */
+    color: #FFFFFF !important;
     font-weight: 600 !important;
 }
 
@@ -39,6 +39,7 @@ section[data-testid="stSidebar"] label {
     color: #FFFFFF !important;
     font-weight: 700 !important;
 }
+
 
 
     /* HEADERS/TITLE: PINK */
@@ -477,5 +478,6 @@ elif page == "Tasks":
 
             if checked != t["completed"]:
                 set_task_completed_from_app(t["id"], checked)
+
 
 
