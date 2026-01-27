@@ -1,7 +1,6 @@
 import streamlit as st
 import time
 from datetime import datetime, date
-
 st.markdown(
     """
     <style>
@@ -15,57 +14,37 @@ st.markdown(
             #FFE6F7 100%
         );
         min-height: 100vh;
-        cursor: none !important;  /* hide cursor */
     }
 
-   section[data-testid="stSidebar"] {
-    background: linear-gradient(
-        180deg,
-        #C20063 0%,
-        #FF1493 40%,
-        #FF0066 100%
-    ) !important;
-    color: #FFFFFF !important;
-    box-shadow: 0 8px 32px rgba(194, 0, 99, 0.7);
-}
+    /* SIDEBAR: HOT PINK WITH WHITE TEXT */
+    section[data-testid="stSidebar"] {
+        background: linear-gradient(180deg, #C20063 0%, #FF1493 40%, #FF0066 100%) !important;
+        color: #FFFFFF !important;
+        box-shadow: 0 8px 32px rgba(194, 0, 99, 0.7);
+    }
 
-section[data-testid="stSidebar"] div {
-    color: #FFFFFF !important;
-}
+    section[data-testid="stSidebar"] * {
+        color: #FFFFFF !important;
+    }
 
-section[data-testid="stSidebar"] p {
-    color: #FFFFFF !important;
-}
-
-section[data-testid="stSidebar"] label {
-    color: #FFFFFF !important;
-    font-weight: 700 !important;
-    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3) !important;
-}
-
-section[data-testid="stSidebar"] span {
-    color: #FFFFFF !important;
-}
-
-section[data-testid="stSidebar"] button {
-    color: #FFFFFF !important;
-}
-
-
-
+    section[data-testid="stSidebar"] label {
+        color: #FFFFFF !important;
+        font-weight: 700 !important;
+        text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3) !important;
+    }
 
     /* HEADERS/TITLE: PINK */
     h1, h2, h3, h4, h5, h6 {
-        color: #FF1493 !important;      /* Barbie pink headers */
+        color: #FF1493 !important;
         text-shadow: 0 0 6px rgba(255, 182, 240, 0.9);
     }
 
     /* NORMAL TEXT: BLACK */
-    body, p, span, li, label, .stMarkdown {
+    body, p, span, li {
         color: #000000 !important;
     }
 
-    /* BUTTONS: PINK PILL STYLE, NO POINTER CURSOR */
+    /* BUTTONS: PINK PILL STYLE */
     .stButton > button {
         background-color: #FF1493 !important;
         color: #FFFFFF !important;
@@ -73,34 +52,21 @@ section[data-testid="stSidebar"] button {
         border: 2px solid #FF8AD9 !important;
         font-weight: 700 !important;
         box-shadow: 0 0 10px rgba(255, 105, 180, 0.5);
-        cursor: none !important;
     }
+
     .stButton > button:hover {
         background-color: #FF69B4 !important;
         color: #000000 !important;
     }
 
-    /* INPUTS: SIMPLE, NO BIG BOX FEEL, NO CURSOR */
+    /* INPUTS */
     input, textarea, select {
         border-radius: 999px !important;
         border: 2px solid #FF9AD9 !important;
         background-color: #FFE6F7 !important;
         color: #000000 !important;
-        cursor: none !important;
     }
 
-    /* SLIDER: PINK TRACK */
-    .stSlider > div > div > div {
-        background: linear-gradient(90deg, #FF69B4, #FFB6F0) !important;
-    }
-
-    /* REMOVE UNNECESSARY CARD BOXES */
-    .stContainer, .stTabs, div[data-testid="stVerticalBlock"] > div {
-        background: transparent !important;
-        box-shadow: none !important;
-        border-radius: 0 !important;
-        padding: 0 !important;
-    }
     </style>
     """,
     unsafe_allow_html=True,
@@ -490,6 +456,7 @@ elif page == "Tasks":
 
             if checked != t["completed"]:
                 set_task_completed_from_app(t["id"], checked)
+
 
 
 
