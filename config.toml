@@ -1,0 +1,7 @@
+[theme]
+base = "light"
+primaryColor = "#FF1493"          # hot pink accents
+backgroundColor = "#FFE6F7"       # very light pink background
+secondaryBackgroundColor = "#FFD0F0" # cards / sidebar background
+textColor = "#4A0035"             # berry text
+font = "sans serif"
